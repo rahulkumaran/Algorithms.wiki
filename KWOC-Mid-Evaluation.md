@@ -1,4 +1,4 @@
-So hey, I'm Rahul Arulkumaran, a B.Tech 2nd year student doing his major in CSE. Coding is something I love and the reason I chose this project was because it would help me to learn more about DS and Algos.
+So hey, I'm Rahul Arulkumaran, a B.Tech 2nd year student doing his major in CSE. Coding is something I love and the reason I chose this project was because it would help me to learn more about DS and Algos. Before entering this project, I was a complete stranger to open source contributions and coding styles and version control tools like Git and GitHub. But now I've learnt a lot about how to use GitHub and how to code while contributing to Open Source projects!
 
 ## Contributions Until Today
 
