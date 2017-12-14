@@ -18,8 +18,9 @@ I created a new PR ([#174](https://github.com/codeIIEST/Algorithms/pull/174)) in
 [#95](https://github.com/codeIIEST/Algorithms/pull/95)--------**MERGED**<br>
 [#112](https://github.com/codeIIEST/Algorithms/pull/112)------**MERGED**<br>
 [#151](https://github.com/codeIIEST/Algorithms/pull/151)------**MERGED**<br>
-[#174](https://github.com/codeIIEST/Algorithms/pull/174)------**OPEN**<br>
-
+[#174](https://github.com/codeIIEST/Algorithms/pull/174)------**MERGED**<br>
+[#206](https://github.com/codeIIEST/Algorithms/pull/206)------**OPEN**<br>
+[#207](https://github.com/codeIIEST/Algorithms/pull/207)------**OPEN**<br>
 ## How I intend to contribute further?
 Well, I'll be adding a few more algorithmic implementations related to computer graphics and I'll also be adding a couple of Project Euler problems.<br>
 I intend on finishing Project Euler problems from problem 20 to problem 30 (minimum).<br>
