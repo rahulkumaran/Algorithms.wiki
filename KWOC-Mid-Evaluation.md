@@ -9,9 +9,13 @@ So hey, I'm Rahul Arulkumaran, a B.Tech 2nd year student doing his major in CSE.
 4) Before I submitted the README, I submitted an issue asking **whether I could assign the task to myself to create a separate folder for Python implementations**, but the very next the we got a message saying the File structure was changing on the whole and as a result my issue was closed. ([#80](https://github.com/codeIIEST/Algorithms/issues/80))<br><br>
 
 5) I also submitted another issue related to **Math Algos Implementations** ([#128](https://github.com/codeIIEST/Algorithms/issues/128)) but as you told me that the things in that were basic and wanted me to go with Project Euler problems from and after 20, I did that.<br>
-I created a new PR ([#174](https://github.com/codeIIEST/Algorithms/pull/174)) in which a **created a new folder called Mathematical Algortihms under which I've solved Project Euler problem 20**. Once accepted, I'll be adding more Project Euler problems to the folder directly.(PR still opened)<br><br>
+I created a new PR ([#174](https://github.com/codeIIEST/Algorithms/pull/174)) in which a **created a new folder called Mathematical Algortihms under which I've solved Project Euler problem 20**. Once accepted, I'll be adding more Project Euler problems to the folder directly (accetped and merged) .<br><br>
 
-6) I also created a new folder for the implementation of graphics algorithms (in reference to the convo we had on the Gitter group for CodeIIEST/Algorithms) and in the new folder i also added a code to make a robot using the **DDA Line Algorithm and Translation of points around a reference point around which the robot was drawn**. I also issued a PR ([#151](https://github.com/codeIIEST/Algorithms/pull/151)) (PR still opened).
+6) I also created a new folder for the implementation of graphics algorithms (in reference to the convo we had on the Gitter group for CodeIIEST/Algorithms) and in the new folder i also added a code to make a robot using the **DDA Line Algorithm and Translation of points around a reference point around which the robot was drawn**. I also issued a PR ([#151](https://github.com/codeIIEST/Algorithms/pull/151)) (PR merged).
+
+7) Added a code for the 21st problem of project euler in the project euler folder. I issued a PR [#206](https://github.com/codeIIEST/Algorithms/pull/206) for the same. (PR still opened)
+
+8) Added my name to the CONTRIBUTORS.md file for which I sent a PR [#207](https://github.com/codeIIEST/Algorithms/pull/207). (PR still opened)
 
 ## PR's given so far
 [#94](https://github.com/codeIIEST/Algorithms/pull/94)--------**MERGED**<br>
