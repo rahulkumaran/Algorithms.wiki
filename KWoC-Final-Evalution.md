@@ -51,3 +51,5 @@ So now that I've made a list of all the PRs that I've merged and I've closed and
 
 **NOTE**: You could check my [blog](https://rahulkumaran.github.io/#kwoc) where I've a separate KWoC section explaining my contributions and all! :)<br>
 THANKS A LOT FOR THIS EXPERIENCE.
+
+`Prateek: Thanks for the contribution. Had a great time working with you`
